@@ -1,0 +1,78 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "logout": "Logout",
+    "home": "Home",
+    "services": "Services",
+    "bills": "Bills",
+    "complaints": "Complaints",
+    "status": "Status",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "select": "Select",
+    "search": "Search",
+    "filter": "Filter",
+    "download": "Download",
+    "print": "Print"
+  },
+  "auth": {
+    "phoneNumber": "Phone Number",
+    "enterPhone": "Enter your phone number",
+    "otp": "OTP",
+    "enterOtp": "Enter OTP",
+    "sendOtp": "Send OTP",
+    "verifyOtp": "Verify OTP",
+    "resendOtp": "Resend OTP",
+    "otpSent": "OTP sent to your phone",
+    "invalidOtp": "Invalid OTP",
+    "loginSuccess": "Login successful"
+  },
+  "services": {
+    "electricity": "Electricity",
+    "gas": "Gas",
+    "water": "Water & Waste Management",
+    "selectService": "Select a Service",
+    "viewBills": "View Bills",
+    "payBill": "Pay Bill",
+    "newConnection": "New Connection",
+    "submitMeterReading": "Submit Meter Reading",
+    "registerComplaint": "Register Complaint"
+  },
+  "bills": {
+    "noBills": "No bills found",
+    "amount": "Amount",
+    "dueDate": "Due Date",
+    "status": "Status",
+    "paid": "Paid",
+    "pending": "Pending",
+    "overdue": "Overdue",
+    "payNow": "Pay Now",
+    "billDetails": "Bill Details"
+  },
+  "complaints": {
+    "registerComplaint": "Register Complaint",
+    "complaintType": "Complaint Type",
+    "description": "Description",
+    "uploadDocuments": "Upload Documents",
+    "complaintRegistered": "Complaint registered successfully",
+    "ticketNumber": "Ticket Number"
+  },
+  "status": {
+    "trackStatus": "Track Status",
+    "requestId": "Request ID",
+    "currentStatus": "Current Status",
+    "lastUpdated": "Last Updated",
+    "statusHistory": "Status History"
+  }
+}
+
+
+
+

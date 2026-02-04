@@ -1,0 +1,78 @@
+{
+  "common": {
+    "welcome": "स्वागत है",
+    "login": "लॉगिन",
+    "logout": "लॉगआउट",
+    "home": "होम",
+    "services": "सेवाएं",
+    "bills": "बिल",
+    "complaints": "शिकायतें",
+    "status": "स्थिति",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "back": "वापस",
+    "next": "अगला",
+    "previous": "पिछला",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफल",
+    "select": "चुनें",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "download": "डाउनलोड",
+    "print": "प्रिंट"
+  },
+  "auth": {
+    "phoneNumber": "फोन नंबर",
+    "enterPhone": "अपना फोन नंबर दर्ज करें",
+    "otp": "OTP",
+    "enterOtp": "OTP दर्ज करें",
+    "sendOtp": "OTP भेजें",
+    "verifyOtp": "OTP सत्यापित करें",
+    "resendOtp": "OTP पुनः भेजें",
+    "otpSent": "OTP आपके फोन पर भेजा गया",
+    "invalidOtp": "अमान्य OTP",
+    "loginSuccess": "लॉगिन सफल"
+  },
+  "services": {
+    "electricity": "बिजली",
+    "gas": "गैस",
+    "water": "पानी और अपशिष्ट प्रबंधन",
+    "selectService": "एक सेवा चुनें",
+    "viewBills": "बिल देखें",
+    "payBill": "बिल भुगतान करें",
+    "newConnection": "नया कनेक्शन",
+    "submitMeterReading": "मीटर रीडिंग जमा करें",
+    "registerComplaint": "शिकायत दर्ज करें"
+  },
+  "bills": {
+    "noBills": "कोई बिल नहीं मिला",
+    "amount": "राशि",
+    "dueDate": "नियत तारीख",
+    "status": "स्थिति",
+    "paid": "भुगतान किया गया",
+    "pending": "लंबित",
+    "overdue": "अतिदेय",
+    "payNow": "अभी भुगतान करें",
+    "billDetails": "बिल विवरण"
+  },
+  "complaints": {
+    "registerComplaint": "शिकायत दर्ज करें",
+    "complaintType": "शिकायत प्रकार",
+    "description": "विवरण",
+    "uploadDocuments": "दस्तावेज़ अपलोड करें",
+    "complaintRegistered": "शिकायत सफलतापूर्वक दर्ज की गई",
+    "ticketNumber": "टिकट नंबर"
+  },
+  "status": {
+    "trackStatus": "स्थिति ट्रैक करें",
+    "requestId": "अनुरोध ID",
+    "currentStatus": "वर्तमान स्थिति",
+    "lastUpdated": "अंतिम अपडेट",
+    "statusHistory": "स्थिति इतिहास"
+  }
+}
+
+
+
+
