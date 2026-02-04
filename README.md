@@ -6,10 +6,6 @@
 
 *Empowering citizens with seamless access to Electricity, Gas, and Water services*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
-
 ---
 
 ## 📸 Prototype & Demo
@@ -18,16 +14,22 @@
 <div style="display: flex; gap: 20px; justify-content: center; margin: 30px 0;">
   <div>
     <h3>📱 Kiosk Interface</h3>
-    <p><em>Add screenshot/demo link here</em></p>
+    <img width="1514" height="762" alt="image" src="https://github.com/user-attachments/assets/13a2d01e-44ad-4417-98ed-402627463081" />
+    <img width="1760" height="730" alt="image" src="https://github.com/user-attachments/assets/9f08c3ab-a804-4146-b3e0-5d894bd96d6a" />
+    <img width="1639" height="697" alt="image" src="https://github.com/user-attachments/assets/d652a412-6578-4f2f-b32e-b8f690d6d50a" />
+    <img width="1601" height="494" alt="image" src="https://github.com/user-attachments/assets/097d8e4b-da70-40cb-920b-2448b5e9dc8e" />
+    <img width="1438" height="788" alt="image" src="https://github.com/user-attachments/assets/ef71b49e-4f89-4d78-8ca9-08a7e997b901" />
+    <img width="1605" height="597" alt="image" src="https://github.com/user-attachments/assets/f0d273e9-3eee-49d9-8c0b-6d9cc8e02934" />
   </div>
   <div>
     <h3>💻 Admin Dashboard</h3>
-    <p><em>Add screenshot/demo link here</em></p>
+    <img width="1689" height="724" alt="image" src="https://github.com/user-attachments/assets/e8dfa0b6-d8c0-49fa-9f38-17a8c5d14b7f" />
+    <img width="1643" height="809" alt="image" src="https://github.com/user-attachments/assets/00137aa0-2d55-40b4-89d4-9934a981132e" />
   </div>
 </div>
 
-**🔗 Live Demo**: [Add your demo link here]  
-**📹 Video Walkthrough**: [Add your video link here]
+**🔗 User Dashboard Link**: https://drive.google.com/file/d/1Cl60G6zYe47haM1-YdiwpzP06vkxztkM/view?usp=sharing  
+**📹 Admin Dashboard Link**: https://drive.google.com/file/d/1qdGvguGoqbgh7B-aCplpJvqHhm6B8r9T/view?usp=sharing
 
 ---
 
@@ -189,20 +191,6 @@ SUVIDHA/
 - **3007** - Document Service
 - **5173** - Frontend (Vite)
 - **5174** - Admin Dashboard (Vite)
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
 
 <div align="center">
 
