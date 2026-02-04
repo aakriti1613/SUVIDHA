@@ -5,17 +5,29 @@
   "private": true,
   "workspaces": [
     "frontend",
-    "admin-dashboard"
+    "admin-dashboard",
+    "backend/services/auth-service",
+    "backend/services/electricity-service",
+    "backend/services/gas-service",
+    "backend/services/water-service",
+    "backend/services/payment-service",
+    "backend/services/notification-service",
+    "backend/services/document-service",
+    "backend/gateway/api-gateway"
   ],
   "scripts": {
-    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:admin\" \"npm run dev:gateway\"",
-    "dev:frontend": "cd frontend && npm run dev",
-    "dev:admin": "cd admin-dashboard && npm run dev",
-    "dev:gateway": "cd backend/gateway/api-gateway && npm run dev",
+    "install:all": "npm install",
+    "clean": "node scripts/clean-node-modules.js",
+    "clean:install": "npm run clean && npm install",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:admin\" \"npm run dev:backend\"",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:admin": "npm run dev --workspace=admin-dashboard",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:gateway": "npm run dev --workspace=backend/gateway/api-gateway",
     "build": "npm run build:frontend && npm run build:admin && npm run build:backend",
-    "build:frontend": "cd frontend && npm run build",
-    "build:admin": "cd admin-dashboard && npm run build",
-    "build:backend": "cd backend && npm run build",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:admin": "npm run build --workspace=admin-dashboard",
+    "build:backend": "npm run build --workspace=backend",
     "docker:up": "docker-compose up -d",
     "docker:down": "docker-compose down"
   },
@@ -30,4 +42,5 @@
     "cloudinary": "^2.9.0"
   }
 }
+
 

@@ -1,0 +1,29 @@
+{
+  "name": "suvidha-backend",
+  "version": "1.0.0",
+  "description": "SUVIDHA Backend Services",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:gateway\" \"npm run dev:services\"",
+    "dev:gateway": "npm run dev --workspace=backend/gateway/api-gateway",
+    "dev:services": "concurrently \"npm run dev:auth\" \"npm run dev:electricity\" \"npm run dev:gas\" \"npm run dev:water\" \"npm run dev:payment\" \"npm run dev:notification\" \"npm run dev:document\"",
+    "dev:auth": "npm run dev --workspace=backend/services/auth-service",
+    "dev:electricity": "npm run dev --workspace=backend/services/electricity-service",
+    "dev:gas": "npm run dev --workspace=backend/services/gas-service",
+    "dev:water": "npm run dev --workspace=backend/services/water-service",
+    "dev:payment": "npm run dev --workspace=backend/services/payment-service",
+    "dev:notification": "npm run dev --workspace=backend/services/notification-service",
+    "dev:document": "npm run dev --workspace=backend/services/document-service",
+    "build": "npm run build:gateway && npm run build:services",
+    "build:gateway": "npm run build --workspace=backend/gateway/api-gateway",
+    "build:services": "concurrently \"npm run build --workspace=backend/services/auth-service\" \"npm run build --workspace=backend/services/electricity-service\" \"npm run build --workspace=backend/services/gas-service\" \"npm run build --workspace=backend/services/water-service\" \"npm run build --workspace=backend/services/payment-service\" \"npm run build --workspace=backend/services/notification-service\" \"npm run build --workspace=backend/services/document-service\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
+
+
+

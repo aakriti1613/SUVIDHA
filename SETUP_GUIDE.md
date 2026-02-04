@@ -149,23 +149,22 @@ docker --version # Should be 20.10.0 or higher
 git clone <repository-url>
 cd SUVIDHA
 
-# Install root dependencies
+# Install ALL dependencies (consolidated in root node_modules)
 npm install
+```
 
-# Install frontend dependencies
-cd frontend
-npm install
-cd ..
+**✨ Benefits of Consolidated Installation:**
+- ✅ Single `node_modules` folder at root (saves disk space)
+- ✅ Faster installation (shared dependencies)
+- ✅ Easier dependency management
+- ✅ All workspaces configured automatically
 
-# Install admin dashboard dependencies
-cd admin-dashboard
+**Note**: If you have existing `node_modules` folders, clean them first:
+```bash
+# Clean up existing node_modules (optional)
+npm run clean
+# Then install
 npm install
-cd ..
-
-# Install backend dependencies
-cd backend
-npm install
-cd ..
 ```
 
 ---
@@ -417,7 +416,7 @@ npm install
 - [ ] Install Node.js 18+
 - [ ] Install Docker Desktop
 - [ ] Clone repository
-- [ ] Install dependencies (root, frontend, backend)
+- [ ] Install dependencies (`npm install` from root - installs all workspaces)
 - [ ] Sign up for MSG91 account
 - [ ] Sign up for PayU account
 - [ ] Sign up for SendGrid account

@@ -56,10 +56,11 @@
 git clone <repository-url>
 cd SUVIDHA
 
-# Install dependencies
+# Install ALL dependencies (consolidated in root node_modules)
 npm install
-cd frontend && npm install && cd ..
-cd backend && npm install && cd ..
+
+# If you have existing node_modules, clean them first:
+npm run clean && npm install
 
 # Configure environment variables
 cp .env.example .env
